@@ -1,0 +1,119 @@
+{
+    "date": "2026-12-24",
+    "items": [
+        {
+            "name": "Bandit",
+            "url": "https://dir.fundingjson.org/view/@github.com/PyCQA",
+            "amount": 15000,
+            "status": "pending"
+        },
+        {
+            "name": "Bioregistry",
+            "url": "https://dir.fundingjson.org/view/@cthoyt.com",
+            "amount": 10000,
+            "status": "pending"
+        },
+        {
+            "name": "CARE",
+            "url": "https://dir.fundingjson.org/view/@ohc.network",
+            "amount": 25000,
+            "status": "pending"
+        },
+        {
+            "name": "cargo-semver-checks",
+            "url": "https://dir.fundingjson.org/view/@github.com/obi1kenobi",
+            "amount": 15000,
+            "status": "pending"
+        },
+        {
+            "name": "HDF5, HSDS, CGNS",
+            "url": "https://dir.fundingjson.org/view/project/@hdfgroup.org/funding/hsds",
+            "amount": 50000,
+            "status": "pending"
+        },
+        {
+            "name": "Heads",
+            "url": "https://dir.fundingjson.org/view/@github.com/linuxboot",
+            "amount": 15000,
+            "status": "pending"
+        },
+        {
+            "name": "js-yaml",
+            "url": "https://dir.fundingjson.org/view/@github.com/nodeca",
+            "amount": 25000,
+            "status": "pending"
+        },
+        {
+            "name": "libheif + libde265",
+            "url": "https://dir.fundingjson.org/view/project/@github.com/strukturag/libheif",
+            "amount": 25000,
+            "status": "pending"
+        },
+        {
+            "name": "MapLibre",
+            "url": "https://dir.fundingjson.org/view/@maplibre.org",
+            "amount": 40000,
+            "status": "pending"
+        },
+        {
+            "name": "OpenCV",
+            "url": "https://dir.fundingjson.org/view/funding/@github.com/opencv",
+            "amount": 50000,
+            "status": "pending"
+        },
+        {
+            "name": "OpenCRVS",
+            "url": "https://dir.fundingjson.org/view/@github.com/opencrvs",
+            "amount": 15000,
+            "status": "pending"
+        },
+        {
+            "name": "OpenMRS",
+            "url": "https://dir.fundingjson.org/view/@github.com/openmrs",
+            "amount": 25000,
+            "status": "pending"
+        },
+        {
+            "name": "PeerTube",
+            "url": "https://dir.fundingjson.org/view/@framasoft.org",
+            "amount": 25000,
+            "status": "pending"
+        },
+        {
+            "name": "Perl 5 Core Maintenance Fund",
+            "url": "https://dir.fundingjson.org/view/project/@perlfoundation.org/perl5-core-maintenance",
+            "amount": 25000,
+            "status": "pending"
+        },
+        {
+            "name": "phpseclib",
+            "url": "https://dir.fundingjson.org/view/@phpseclib.com",
+            "amount": 25000,
+            "status": "pending"
+        },
+        {
+            "name": "raylib",
+            "url": "https://dir.fundingjson.org/view/@www.raylib.com",
+            "amount": 15000,
+            "status": "pending"
+        },
+        {
+            "name": "VideoLAN",
+            "url": "https://dir.fundingjson.org/view/@www.videolan.org",
+            "amount": 100000,
+            "status": "pending"
+        },
+        {
+            "name": "Mickaël Schoentgen (watchdog, MARISA Trie, python-mss)",
+            "url": "https://dir.fundingjson.org/view/@www.tiger-222.fr",
+            "amount": 20000,
+            "status": "pending"
+        },
+        {
+            "name": "Zendalona",
+            "url": "https://dir.fundingjson.org/view/@zendalona.com",
+            "amount": 25000,
+            "status": "pending"
+        }
+    ]
+}
