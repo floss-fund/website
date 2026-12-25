@@ -3,9 +3,9 @@
 
 <head>
   <meta charset="utf-8">
-  {% if section.title %}
+  {% if section is defined and section.title %}
     <title>{{ section.title }}</title>
-  {% elif page.title %}
+  {% elif page is defined and page.title %}
     <title>{{ page.title }}</title>
   {% elif config.extra.default_title %}
     <title>{{ config.extra.default_title }}</title>

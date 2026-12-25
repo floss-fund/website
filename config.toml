@@ -1,13 +1,11 @@
 base_url = "https://floss.fund"
 
-
 generate_feeds = true
 generate_sitemap = true
 feed_filenames = ["rss.xml"]
 
-[markdown]
-highlight_code = true
-highlight_theme = "two-dark"
+[markdown.highlighting]
+theme = "one-dark-pro"
 
 [extra]
 default_title = "Funding for Free and Open Source projects - FLOSS/fund"

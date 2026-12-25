@@ -21,7 +21,7 @@ We are happy to announce the second and final tranche of 2025, totaling **$675,0
 
 We will be reaching out to all recipients in the coming days to initiate the due processes and formalities.
 
-{{ status_table(year="2025", tranche="2") }}
+{{ <status year="2025" tranches={[2]} /> }}
 
 As is evident, there is significant diversity in these projects, which range from developer tools and consumer apps, programming languages and libraries to critical FOSS infrastructure to humanitarian and social-impact work. This diversity, although great, has nuances and intricacies which makes the running of a non-thematic, open-ended fund for FOSS projects tricky.
 

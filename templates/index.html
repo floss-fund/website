@@ -46,7 +46,7 @@
       <h3>Updates</h3>
       {% set blog = get_section(path="blog/_index.md") %}
       <ul>
-        {% for post in blog.pages | slice(end=10) %}
+        {% for post in blog.pages[:10] %}
         <li>
           <a href="{{ post.permalink }}">{{ post.title }}</a>
           <span class="date">{{ post.date | date(format="%B %d, %Y") }}</span>

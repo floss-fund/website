@@ -99,6 +99,11 @@ code {
         display: block;
         max-height: 50vh;
     }
+    .giallo-l {
+        display: inline-block;
+        min-height: 1lh;
+        width: 100%;
+    }
     code:not(pre code) {
         background: #edfbf3;
         display: inline-block;

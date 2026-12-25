@@ -1,14 +1,11 @@
-{%- import "macros/status_table.html" as table_macro -%}
-{%- set year = year -%}
-{%- set files = files | split(pat=",") -%}
+{% component status(year, tranches, show_total=false) %}
 
 {%- set total_all = 0 -%}
 {%- set pending_all = 0 -%}
 {%- set complete_all = 0 -%}
 
-{% for file in files %}
-  {%- set file_trimmed = file | trim -%}
-  {%- set data_path = "data/status/" ~ year ~ "/" ~ file_trimmed ~ ".json" -%}
+{% for tranche in tranches %}
+  {%- set data_path = "data/status/" ~ year ~ "/" ~ tranche ~ ".json" -%}
   {%- set data = load_data(path=data_path) -%}
 
   {% if data.items %}
@@ -31,13 +28,13 @@
         {%- endif -%}
 
     {% endfor %}
-    <h3>Tranche {{ file_trimmed }} ({{ data.date | date(format="%b %Y") }}) &mdash; ${{ total }}</h3>
-
-    {{ table_macro::render(items=data.items, total=total, complete=complete, pending=pending) }}
+    <h3>Tranche {{ tranche }} ({{ data.date | date(format="%b %Y") }}) &mdash; ${{ total }}</h3>
+    {{ <status_table items={data.items} complete pending /> }}
   </div>
   {% endif %}
 {% endfor %}
 
+{% if show_total %}
 <h3>Total for {{ year }}</h3>
 <table class="status-table">
   <thead>
@@ -55,3 +52,5 @@
     </tr>
   </tbody>
 </table>
+{% endif %}
+{% endcomponent status %}

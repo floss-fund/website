@@ -9,7 +9,7 @@ We are happy to announce our first tranche—9 open source projects and organisa
 
 Since launching FLOSS/fund in October 2024, we've received applications from diverse projects. Our experimental approach of soliciting applications through the open, publicly indexable [`funding.json`](https://fundingjson.org) manifest, has not only helped our overall processes significantly, but has encouraged many projects to start structuring and publicising their FOSS funding needs.
 
-{{ status_table(year="2025", tranche="1") }}
+{{ <status year="2025" tranches={[1]} /> }}
 
 The necessary logistical and legal paperwork for disbursal are at different stages across projects. In the coming months, we hope to streamline our processes to bring down the disbursal time significantly. We will update this post as the status changes, in addition to publishing a consolidated annual report.
 
